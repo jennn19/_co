@@ -8,7 +8,7 @@
 - 算術與記憶功能如何由更小的邏輯元件組成
 - 所有複雜行為最終都能還原成 NAND / 基本邏輯閘的組合
 
-## 整條流程（由上而下：Compiler => Gate）
+## 整條流程（由上而下：Compiler => Gate） 
 
 ### 1. OS + Compiler（最高層軟體）
 - **Compiler（Jack Compiler）**：把 Jack 高階語言（類別、方法、迴圈、條件、運算式）編譯成 VM 指令。
